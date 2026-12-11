@@ -1,0 +1,7 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^\. - [F,L]
+    RewriteRule ^database(/|$) - [F,L,NC]
+</IfModule>
