@@ -78,6 +78,7 @@ if (isset($_GET['hapus'])) {
                                 <h5 class="mb-0">Daftar Kategori</h5>
                             </div>
                             <div class="card-body">
+                                <div class="table-responsive">
                                 <table class="table table-hover table-striped align-middle">
                                     <thead class="table-light">
                                         <tr>
@@ -106,6 +107,7 @@ if (isset($_GET['hapus'])) {
                                         <?php endwhile; ?>
                                     </tbody>
                                 </table>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -114,5 +116,6 @@ if (isset($_GET['hapus'])) {
         </main>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>document.getElementById('page-title').textContent = 'Kategori Produk';</script>
 </body>
 </html>

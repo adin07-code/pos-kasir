@@ -51,9 +51,35 @@ const updateTime = () => {
 updateTime();
 setInterval(updateTime, 60000); // Update setiap menit
 
-// Toggle Sidebar Mobile
+// Toggle Sidebar Mobile + Backdrop
+const sidebarEl = document.querySelector('.sidebar');
+const backdropEl = document.getElementById('sidebarBackdrop');
+const closeSidebar = () => {
+    sidebarEl?.classList.remove('show');
+    backdropEl?.classList.remove('show');
+    document.body.style.overflow = '';
+};
+const openSidebar = () => {
+    sidebarEl?.classList.add('show');
+    backdropEl?.classList.add('show');
+    document.body.style.overflow = 'hidden';
+};
+
 document.getElementById('sidebarToggle')?.addEventListener('click', function() {
-    const sidebar = document.querySelector('.sidebar');
-    if(sidebar) sidebar.classList.toggle('show');
+    if (sidebarEl?.classList.contains('show')) {
+        closeSidebar();
+    } else {
+        openSidebar();
+    }
+});
+document.getElementById('sidebarCloseBtn')?.addEventListener('click', closeSidebar);
+backdropEl?.addEventListener('click', closeSidebar);
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeSidebar();
+});
+document.querySelectorAll('.sidebar .nav-item').forEach((link) => {
+    link.addEventListener('click', () => {
+        if (window.innerWidth <= 992) closeSidebar();
+    });
 });
 </script>

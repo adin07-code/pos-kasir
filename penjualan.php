@@ -68,11 +68,11 @@ $cart = $_SESSION['cart'] ?? [];
                                 </form>
 
                                 <!-- Grid Produk -->
-                                <div class="row" id="produk-grid">
+                                <div class="row g-2 g-md-3" id="produk-grid">
                                     <?php while ($produk = $result->fetch_assoc()): ?>
-                                        <div class="col-md-3 mb-3">
+                                        <div class="col-6 col-md-4 col-xl-3">
                                             <div class="card h-100 product-card shadow-sm">
-                                                <div class="product-image" style="height: 150px; overflow: hidden; background: #f5f5f5;">
+                                                <div class="product-image" style="height: 128px; overflow: hidden; background: #f5f5f5;">
                                                     <?php if (!empty($produk['gambar']) && file_exists("assets/uploads/" . $produk['gambar'])): ?>
                                                         <img src="assets/uploads/<?= htmlspecialchars($produk['gambar']) ?>" 
                                                              class="card-img-top" style="height: 100%; object-fit: cover;">
@@ -114,7 +114,7 @@ $cart = $_SESSION['cart'] ?? [];
                                 <!-- Pagination -->
                                 <?php if ($totalPages > 1): ?>
                                     <nav class="mt-4">
-                                        <ul class="pagination justify-content-center">
+                                        <ul class="pagination pagination-sm flex-wrap justify-content-center gap-1">
                                             <?php if ($page > 1): ?>
                                                 <li class="page-item">
                                                     <a class="page-link" href="?page=1<?= !empty($search) ? '&search=' . urlencode($search) : '' ?>">

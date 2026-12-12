@@ -68,7 +68,7 @@ while ($row = $result->fetch_assoc()) {
             <?php include 'includes/navbar.php'; ?>
 
             <div class="container-fluid p-4">
-                <div class="row mb-4">
+                <div class="row g-3 mb-4">
                     <div class="col-12">
                         <h2 class="fw-bold mb-1">
                             <i class="fas fa-file-alt text-primary"></i> Laporan Penjualan
@@ -89,7 +89,7 @@ while ($row = $result->fetch_assoc()) {
                                 <input type="date" id="sampai" name="sampai" class="form-control" value="<?= $sampai_tanggal ?>" required>
                             </div>
                             
-                            <div class="col-md-6 d-flex align-items-end gap-2">
+                            <div class="col-md-6 d-flex flex-wrap align-items-end gap-2">
                                 <button type="submit" class="btn btn-primary" title="Tampilkan Data">
                                     <i class="fas fa-filter"></i> Filter
                                 </button>
@@ -110,7 +110,7 @@ while ($row = $result->fetch_assoc()) {
                     </div>
                 </div>
 
-                <div class="row mb-4">
+                <div class="row g-3 mb-4">
                     <div class="col-md-4">
                         <div class="stat-card bg-primary text-white">
                             <div class="stat-icon"><i class="fas fa-receipt"></i></div>
@@ -140,7 +140,7 @@ while ($row = $result->fetch_assoc()) {
                     </div>
                 </div>
 
-                <div class="row mb-4">
+                <div class="row g-3 mb-4">
                     <div class="col-lg-8">
                         <div class="card shadow-sm h-100">
                             <div class="card-header bg-white border-bottom">

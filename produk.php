@@ -50,14 +50,14 @@ while ($row = $kategori_result->fetch_assoc()) {
             <!-- Page Content -->
             <div class="container-fluid p-4">
                 <div class="row mb-4">
-                    <div class="col-12 d-flex justify-content-between align-items-center">
+                    <div class="col-12 d-flex flex-wrap justify-content-between align-items-center gap-2">
                         <div>
                             <h2 class="fw-bold mb-1">
                                 <i class="fas fa-boxes text-primary"></i> Manajemen Produk
                             </h2>
-                            <p class="text-muted">Total Produk: <strong><?= count($produk_list) ?></strong></p>
+                            <p class="text-muted mb-0">Total Produk: <strong><?= count($produk_list) ?></strong></p>
                         </div>
-                        <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalTambahProduk">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalTambahProduk">
                             <i class="fas fa-plus-circle"></i> Tambah Produk
                         </button>
                     </div>

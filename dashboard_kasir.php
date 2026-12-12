@@ -59,7 +59,7 @@ $recent_trx = $conn->query($query_trx);
                     </div>
                 </div>
 
-                <div class="row mb-4">
+                <div class="row g-3 mb-4">
                     <div class="col-md-8">
                         <a href="penjualan.php" class="card shadow-sm border-0 h-100 text-decoration-none hover-scale">
                             <div class="card-body d-flex align-items-center justify-content-center flex-column py-5">

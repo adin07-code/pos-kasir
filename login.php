@@ -82,13 +82,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <style>
         body {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            height: 100vh;
+            min-height: 100vh;
+            min-height: 100dvh;
             display: flex;
             align-items: center;
             justify-content: center;
             font-family: 'Segoe UI', sans-serif;
             margin: 0;
-            overflow: hidden;
+            padding: 16px 0;
+            overflow-x: hidden;
+            overflow-y: auto;
         }
 
         .login-wrapper {
@@ -133,7 +136,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         .form-control {
-            height: 45px;
+            height: 46px;
+            font-size: 16px;
             border-radius: 8px;
             padding-left: 15px;
             border-left: none;
@@ -198,6 +202,26 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             font-weight: bold;
             color: #555;
             min-width: 70px;
+        }
+
+        @media (max-width: 576px) {
+            .login-header {
+                padding: 22px 16px;
+            }
+            .login-header .fa-3x {
+                font-size: 2.2rem;
+            }
+            .login-header h2 {
+                font-size: 1.45rem;
+            }
+            .login-body {
+                padding: 24px 18px;
+            }
+            .demo-account {
+                margin-top: 18px;
+                padding: 12px;
+                font-size: 0.8rem;
+            }
         }
     </style>
 </head>

@@ -8,12 +8,16 @@ $current_page = basename($_SERVER['PHP_SELF']);
 $user_role = $_SESSION['user_role'] ?? '';
 ?>
 
-<aside class="sidebar">
-    <div class="sidebar-header">
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<aside class="sidebar" id="appSidebar">
+    <div class="sidebar-header d-flex align-items-center justify-content-between">
         <div class="logo-section">
             <i class="fas fa-cash-register"></i>
             <h3>POS KASIR</h3>
         </div>
+        <button type="button" class="btn btn-sm text-white sidebar-close-btn" id="sidebarCloseBtn" aria-label="Tutup menu" style="display: none; background: rgba(255,255,255,0.16); border: none; width: 34px; height: 34px; align-items: center; justify-content: center; border-radius: 8px;">
+            <i class="fas fa-times"></i>
+        </button>
     </div>
 
     <nav class="sidebar-nav">
